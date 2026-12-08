@@ -123,7 +123,7 @@ button { cursor: pointer; }
   }
   &__dot {
     display: grid;
-    width: 44px;
+    width: 24px;
     height: 44px;
     place-items: center;
     border: 0;
@@ -329,6 +329,7 @@ button { cursor: pointer; }
   .hero__inner, .feature__inner, .stats__inner, .testimonial__inner { grid-template-columns: minmax(0, 1fr); }
   .hero__image, .feature__image, .testimonial__image { justify-self: center; max-width: min(100%, 300px); }
   .hero__image { margin-top: .75rem; }
+  .hero__dot { width: 44px; }
   .logo-list { justify-content: center; min-height: auto; }
   .community__grid, .blog__grid { grid-template-columns: minmax(0, 1fr); max-width: 420px; margin-inline: auto; }
   .feature__image_size_small { margin: 0; }
