@@ -139,7 +139,7 @@ button {
   gap: clamp(0.85rem, 2vw, 1.5rem);
   font-weight: 500;
 }
-.header__links a:hover {
+.header__link:hover {
   color: #28732d;
   text-decoration: underline;
 }
@@ -210,12 +210,13 @@ button {
   background: #4caf4f;
 }
 
-.section__title {
+.section-title {
   color: #4d4d4d;
   font-size: clamp(1.65rem, 3.2vw, 2.25rem);
   font-weight: 600;
   line-height: 1.22;
 }
+
 .section__intro {
   margin-top: 0.5rem;
 }
@@ -458,7 +459,7 @@ button {
   grid-template-columns: 1.55fr 0.72fr 0.72fr 1.22fr;
   gap: 2rem;
 }
-.footer__company p {
+.footer__copyright {
   margin-block: 2.5rem;
   font-size: 0.875rem;
 }
@@ -489,7 +490,7 @@ button {
   gap: 0.625rem;
   font-size: 0.875rem;
 }
-.footer__list a:hover {
+.footer__link:hover {
   text-decoration: underline;
 }
 
@@ -593,7 +594,7 @@ button {
   .header__links {
     gap: 0.5rem 1.25rem;
   }
-  .header__links a {
+  .header__link {
     display: inline-block;
     padding-block: 0.25rem;
   }
@@ -652,7 +653,7 @@ button {
   .footer__subscription {
     grid-area: auto/1/auto/-1;
   }
-  .footer__company p {
+  .footer__copyright {
     margin-block: 1.25rem;
   }
   .footer__title {
